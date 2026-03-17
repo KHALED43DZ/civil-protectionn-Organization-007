@@ -1,0 +1,51 @@
+{
+  "name": "نظام إدارة مهام فصائل الحماية المدنية",
+  "short_name": "توزيع المهام",
+  "description": "نظام رقمي لتسيير فصائل الحماية المدنية وتوزيع المهام اليومية",
+  "start_url": "/civil-protectionn-Organization-002/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e63946",
+  "icons": [
+    {
+      "src": "icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "screenshot-narrow.png",
+      "sizes": "360x640",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "جدول المناوبة",
+      "url": "/civil-protectionn-Organization-002/index.html#shifts",
+      "icons": [{ "src": "icon-96.png", "sizes": "96x96" }]
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "lang": "ar-DZ",
+  "dir": "rtl"
+}
+
